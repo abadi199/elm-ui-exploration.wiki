@@ -1,4 +1,3 @@
-# Research and Plan
 This document contains research and plan for building UI library with great UX and accessibility.
 
 ## Prior Works on UI library in Elm
