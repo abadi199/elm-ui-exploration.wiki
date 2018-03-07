@@ -10,7 +10,7 @@ This document contains research and plan for building UI library with great UX a
 
 ## UI Elements
 - Forms
- - Input
+  - Input
     - Input Text
     - Input Number
     - Masked Input 
