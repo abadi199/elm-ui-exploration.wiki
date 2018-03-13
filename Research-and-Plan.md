@@ -8,30 +8,45 @@ This document contains research and plan for building UI library with great UX a
   - Pros: no native/kernel codes.
   - Cons: still have a dependency on Google MDL CSS code. 
 
+## UI Parts
+Namespace: `UI.Parts`
+
+- Label
+- Input
+  - Input Text
+  - Input Number
+  - Masked Input 
+  - Checkbox
+  - International Phone Input
+- Dropdown
+  - Single Dropdown: local autocomplete
+  - Multi-select Dropdown
+ - Datepicker
+  - Date only
+  - Time (analog/digital) only
+  - Date and Time (analog/digital) 
+- Icon
+  - Error
+  - Info
+  - Warning
+  - Success
+- Tooltip
+
 ## UI Elements
-- Forms
+Namespace: `UI.Elements`
+- Fields
   - Input
-    - Input Text
-    - Input Number
-    - Masked Input 
-    - Checkbox
-    - Checkbox List
-    - Radio List
-    - International Phone Input
-  - Button
-    - Primary Button
-    - Secondary Button
-    - Link Button
-    - Button Group
-    - Button Dropdown
+  - Checkbox List
+  - Radio List
   - Dropdown
-    - Single Dropdown: local autocomplete
-    - Multi-select Dropdown
-  - Autocomplete: remote autocomplete
   - Datepicker
-    - Date only
-    - Time (analog/digital) only
-    - Date and Time (analog/digital)
+- Button
+  - Primary Button
+  - Secondary Button
+  - Link Button
+  - Button Group
+  - Button Dropdown
+- Autocomplete: remote autocomplete
 - Message
 - Dialog
 - Accordion
@@ -43,6 +58,7 @@ This document contains research and plan for building UI library with great UX a
 - ...
 
 ## UI Patterns
+Namespace: `UI.Patterns`
 - Form
   - Inline/Compact Form
   - Regular Form
