@@ -8,7 +8,7 @@ This document contains research and plan for building UI library with great UX a
   - Pros: no native/kernel codes.
   - Cons: still have a dependency on Google MDL CSS code. 
 
-## UI Parts
+## UI Parts 
 Namespace: `UI.Parts`
 
 - Label
@@ -21,7 +21,7 @@ Namespace: `UI.Parts`
 - Dropdown
   - Single Dropdown: local autocomplete
   - Multi-select Dropdown
- - Datepicker
+- Datepicker
   - Date only
   - Time (analog/digital) only
   - Date and Time (analog/digital) 
@@ -34,6 +34,7 @@ Namespace: `UI.Parts`
 
 ## UI Elements
 Namespace: `UI.Elements`
+
 - Fields
   - Input
   - Checkbox List
@@ -54,25 +55,49 @@ Namespace: `UI.Elements`
 - Grid/Table
 - Progress Indicator
 - Spinner
-- 
 - ...
 
 ## UI Patterns
 Namespace: `UI.Patterns`
+
 - Form
   - Inline/Compact Form
   - Regular Form
  
-### Forms
-#### Input
+## UI Parts
+### Input
 Features:
+
 - Provides great accessibility with great support for screen-readers.
 - Support basic validation with an option to create a custom validator, and possibly a remote validator (maybe?)
 - Required indicator
 - Label text (visible or invisible)
 - (Optional) Help Text
 
+### DropDown
+
+Features:
+
+- Autocomplete
+- Multi Select Dropdown
+
+### DatePicker
+
+Features:
+
+- Date Range
+- Time Range
+- TimeZone configuration
+
+
 #### Example of forms with good UX
 https://alistapart.com/article/inline-validation-in-web-forms
 
 ### Accordion
+
+## UI System
+### Layered UI
+A UI system for managing layer such as modal dialog, menu overlay, tooltip, etc.
+
+### Unique ID
+A UI system for automatically generate a unique ID for input element.
